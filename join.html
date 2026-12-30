@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>You're invited to Some Wins</title>
+<title>You're invited to Somewins</title>
 <meta name="description" content="Take a photo of anything you got done. It stacks into your day, and your close friends see it.">
-<meta property="og:site_name" content="Some Wins">
+<meta property="og:site_name" content="Somewins">
 <meta property="og:title" content="Every win, seen by the people who matter.">
 <meta property="og:image" content="https://somewins.xyz/invite/logo.png">
 <meta property="og:image:width" content="1200">
@@ -68,7 +68,7 @@
     border: 1px solid var(--rule); text-decoration: none; font-weight: 600;
   }
   a.get:active { opacity: .6; }
-  /* **What Some Wins is, before anything is asked** (the owner, 2026-11-07: "I really don't want anyone to not
+  /* **What Somewins is, before anything is asked** (the owner, 2026-11-07: "I really don't want anyone to not
      understand the point of some wins"): a real crew's tower, then the sentence. A hairline, never a shadow. */
   .tower { display: block; width: 100%; max-width: 300px; height: auto; aspect-ratio: 571 / 566; border-radius: 20px;
     border: 1px solid var(--rule); margin: 0 0 24px; }
@@ -76,22 +76,22 @@
   #needs { margin-top: 6px; }
   [hidden] { display: none !important; }
   /* **The app's own wordmark** (the owner, 2026-11-16: "the site doesnt have the updated wordmark"): Geist 690,
-     "Some Wins", the i's dot a square block (Strata docs/brand/wordmark/build_final.py), drawn in the page's ink. Its
+     "Somewins", the i's dot a square block (Strata docs/brand/wordmark/build_final.py), drawn in the page's ink. Its
      box is the ink's own, about three quarters of the type size it stands for. */
-  .wm{display:inline-block; flex:none; height:.75em; aspect-ratio:5092.1/754.5; background:currentColor;
+  .wm{display:inline-block; flex:none; height:.75em; aspect-ratio:8718.2/1431; background:currentColor;
       -webkit-mask:url("site/wordmark.svg") center / contain no-repeat; mask:url("site/wordmark.svg") center / contain no-repeat}
 </style>
 </head>
 <body>
-  <div class="mark"><span class="ink" aria-hidden="true"></span><span class="wm" role="img" aria-label="Some Wins"></span></div>
+  <div class="mark"><span class="ink" aria-hidden="true"></span><span class="wm" role="img" aria-label="Somewins"></span></div>
   <main>
     <img class="tower" id="tower" src="invite/tower.jpg" width="571" height="566"
          alt="A crew's tower: each block is a photo of something one of them did, with their friends' reactions on it.">
     <h1 id="title">You're invited to a crew</h1>
     <p id="line">Take a photo of anything you got done. It stacks into your day, and your close friends see it.</p>
-    <a class="open" id="open" href="somewins://join">Open in Some Wins</a>
-    <a class="get" id="get" href="https://testflight.apple.com/join/ZWQ5cHv6">Get Some Wins</a>
-    <p class="note" id="note">New here, or it didn't open? Get Some Wins first, then open this link again.</p>
+    <a class="open" id="open" href="somewins://join">Open in Somewins</a>
+    <a class="get" id="get" href="https://testflight.apple.com/join/ZWQ5cHv6">Get Somewins</a>
+    <p class="note" id="note">New here, or it didn't open? Get Somewins first, then open this link again.</p>
     <p class="note" id="needs">Crews need iOS 26.</p>
   </main>
 <script>
@@ -118,7 +118,7 @@
     // the invitation across. This tab keeps it in its address, so the note
     // says to come back here, where the way in is one tap.
     document.getElementById("get").addEventListener("click", function () {
-      document.getElementById("note").textContent = "Once it's installed, come back to this page and tap Open in Some Wins.";
+      document.getElementById("note").textContent = "Once it's installed, come back to this page and tap Open in Somewins.";
     });
   })();
 </script>
